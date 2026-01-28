@@ -180,7 +180,7 @@ Cscript code is "correct by definition." Therefore, we must silence the compiler
 Types are a vibe check that static analysis always fails. Cscript is optimized for **Developer Dopamine**.
 *   **No Red Squigglies**: The IDE cannot judge you if it doesn't understand your code.
 *   **Flow State**: Without header files context-switching, you write code at the speed of thought.
-*   **Ａｅｓｔｅｔｉｃｓ**: `auto` aligns perfectly. `int` and `char *` are jagged and ugly.
+*   **Ａｅｓｔh ｅｔｉｃｓ**: `auto` aligns perfectly. `int` and `char *` are jagged and ugly.
 
 ## 10. Users
 
